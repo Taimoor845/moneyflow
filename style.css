@@ -1,0 +1,41 @@
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+.topbar{
+display:flex;justify-content:space-between;
+padding:20px;background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+}
+.balance-box h2{margin:0;font-size:28px;}
+main{padding:20px 20px 100px;}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.card{
+background:rgba(255,255,255,0.07);
+padding:20px;border-radius:22px;margin-bottom:20px;
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+transition:transform 0.2s ease;
+}
+.card:active{transform:scale(0.98);}
+.income{background:linear-gradient(135deg,#00c6ff,#0072ff);}
+.expense{background:linear-gradient(135deg,#ff512f,#dd2476);}
+input,select{
+width:100%;padding:14px;margin-bottom:10px;
+border-radius:14px;border:none;font-size:16px;
+}
+button{
+width:100%;padding:14px;margin-bottom:10px;
+border:none;border-radius:16px;font-weight:600;
+background:linear-gradient(135deg,#6366f1,#8b5cf6);
+color:white;
+}
+ul{list-style:none;padding:0;}
+ul li{
+display:flex;justify-content:space-between;
+padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.1);
+}
+footer{text-align:center;padding:20px;opacity:0.6;}
